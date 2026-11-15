@@ -3,6 +3,8 @@ permalink: /
 title: "SIGMA Laboratory"
 excerpt: "Statistical Inference, Generative Modeling & Applications at UNIST"
 author_profile: true
+header:
+  teaser: "sigma_lab_logo_2.png"
 redirect_from:
   - /about/
   - /about.html
