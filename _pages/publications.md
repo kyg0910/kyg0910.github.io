@@ -38,8 +38,7 @@ author_profile: true
 [Pre. 2] Yang B., **Kim, Y.-G.**, and Wang Y. Deep Representation Learning for Optimizing Treatment Decisions with Electroencephalogram Biomarkers.
 * Under major revision at *Biometrics*; This work was selected as the Runner-up in the student paper competition for the Statistics in Imaging Section of the ASA.
 
-[Pre. 3] Liu, M., Huang, Z., Li, H., **Kim, Y.-G.**, and Xing, Y. How to Enhance Downstream Adversarial Robustness (almost) without Touching the Pre-Trained Foundation Model?
-* Submitted to *NeurIPS*.
+[Pre. 3] Liu, M., Huang, Z., Li, H., **Kim, Y.-G.**, and Xing, Y. How to Enhance Downstream Adversarial Robustness (almost) without Touching the Pre-Trained Foundation Model? [[ArXiv]](https://arxiv.org/abs/2504.10850)
 
 [Pre. 4] Zheng, X., Ravid, O., Barry, R. A.J., Kim, Y., Wang, Q., **Kim, Y.-G.**, Zhu, X.‡ and He, X.‡ (2024). Denoising Variational Autoencoder as a Feature Reduction Pipeline for the diagnosis of Autism based on Resting-state fMRI. [[Arxiv]](https://arxiv.org/abs/2410.00068)
    ‡: Equal contribution of the corresponding authors
