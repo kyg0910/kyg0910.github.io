@@ -23,4 +23,4 @@ author_profile: true
 6. **Kim, Y.-G.** (2025). "Reliable Statistical Reasoning with Conditional Generative Models." *Ulsan National Institute of Science and Technology (UNIST).*
 7. **Kim, Y.-G.** (2026). "Multi-Modal Representation Learning with Partially Pairwise Observations." *The Korean Statistical Society (KSS) Summer Conference, Gyeongju, Republic of Korea.*
 8. **Kim, Y.-G.** (2026). "Multi-Modal Representation Learning with Partially Pairwise Observations." *The Korean Mathematical Society (KMS) Fall Conference, Gwangju, Republic of Korea.*
-
+9. **Kim, Y.-G.** (2026). "Representation Learning for Multi-Modal Data with Partial Pairwise Observations." *The Korean Society of Digital Health Fall Conference, Gwangju, Republic of Korea.*
