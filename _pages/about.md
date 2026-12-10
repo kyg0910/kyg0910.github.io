@@ -27,7 +27,7 @@ I am **Young-geun Kim**, a tenure-track Assistant Professor in the Department of
 
 We welcome undergraduate students interested in **statistics, machine learning, or data analysis**. Potential activities include group study using Stanford's **CS231n or CS236** materials and hands-on statistical data analysis, with access to GPU workstations and servers. **Enrollment in a research internship course is not required.** For inquiries, please contact Prof. Young-geun Kim at [younggeun91@unist.ac.kr](mailto:younggeun91@unist.ac.kr).
 
-👉 **[한국어 공고 (PDF)](https://github.com/kyg0910/kyg0910.github.io/blob/master/_pages/Undergraduate_Internship_Recruitment_KR.pdf)** · **[English Announcement (PDF)](https://github.com/kyg0910/kyg0910.github.io/blob/master/_pages/Undergraduate_Internship_Recruitment_EN.pdf)**
+👉 <a href="/files/Undergraduate_Internship_Recruitment_KR.pdf" download><strong>한국어 공고 (PDF 다운로드)</strong></a> · <a href="/files/Undergraduate_Internship_Recruitment_EN.pdf" download><strong>English Announcement (Download PDF)</strong></a>
 
 - **M.S. / Ph.D. Opportunities:** We welcome motivated students interested in statistical AI theory or biomedical/vision applications. Please contact Prof. Young-geun Kim (`younggeun91@unist.ac.kr`) with your CV and transcript.
 - **UNIST-UTA Joint RA:** U.S. NIH-funded visiting research opportunity (up to 6 months) at the University of Texas at Arlington in neuroimaging AI. 👉 **[Program Details (PDF)](https://github.com/kyg0910/kyg0910.github.io/blob/master/_pages/UNIST-UTA%20joint%20research%20assistantship%20in%20neuroimaging.pdf)**
